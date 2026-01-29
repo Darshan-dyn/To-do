@@ -1,0 +1,188 @@
+/* LIGHT MODE - default */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #74ebd5, #ACB6E5);
+    margin: 0;
+    padding: 0;
+    transition: background 0.3s, color 0.3s;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    /* centers horizontally */
+    padding: 20px;
+}
+
+.app-container {
+    max-width: 1800px;
+    height: 789px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(20, 223, 234, 0.2);
+    transition: background 0.3s, color 0.3s;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.filter-buttons button {
+    margin: 5px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.filter-buttons button.active {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+}
+
+/* Removed dark-mode toggle button */
+.theme-toggle {
+    display: none;
+}
+
+/* Checkbox styling */
+input[type="checkbox"] {
+    transform: scale(1.2);
+    margin-right: 8px;
+}
+
+/* Task alignment */
+.task-item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 5px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid #ddd;
+    font-size: 16px;
+    flex-wrap: wrap;
+}
+
+.task-details {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    color: black;
+}
+
+.task-main {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-meta {
+    font-size: 14px;
+    color: #666;
+    margin-left: 28px;
+    /* aligns under task text */
+}
+
+/* Color styling based on filter */
+.completed-task {
+    color: green;
+    font-weight: bold;
+}
+
+.under-progress-task {
+    color: red;
+    font-weight: bold;
+}
+
+.normal-task {
+    color: black;
+    font-weight: normal;
+}
+
+.task-buttons {
+    display: flex;
+    gap: 5px;
+}
+
+button.edit-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 3px 6px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button.delete-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 3px 6px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Submit button */
+button.mark-completed {
+    margin-top: 10px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Completion message */
+.completion-message {
+    margin-top: 10px;
+    color: green;
+    font-weight: bold;
+}
+
+/* Default styles */
+.edit-btn {
+    background-color: #0d6efd;
+    /* Blue */
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    /* Red */
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Click effect (mouse is held down) */
+.edit-btn:active {
+    background-color: #084298;
+    /* Darker blue */
+}
+
+.delete-btn:active {
+    background-color: #a71d2a;
+    /* Darker red */
+}
+
+.edit-btn:hover {
+    background-color: #0056b3;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+}

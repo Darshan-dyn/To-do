@@ -1,0 +1,46 @@
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f1f1f1;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Generic button style */
+button {
+    margin-left: 5px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Specific styles — placed after the generic one */
+button.edit {
+    background-color: #0984e3;
+    color: white;
+}
+
+button.delete {
+    background-color: #d63031;
+    color: white;
+}
+
+input {
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+    transition: 0.2s;
+}

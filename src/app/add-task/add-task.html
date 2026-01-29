@@ -1,0 +1,13 @@
+<div class="add-task-container">
+    <input [(ngModel)]="taskText" placeholder="Enter task" />
+
+    <input type="date" [(ngModel)]="taskDueDate" />
+
+    <select [(ngModel)]="taskPriority">
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+    </select>
+
+    <button (click)="addTask()">Add Task</button>
+</div>

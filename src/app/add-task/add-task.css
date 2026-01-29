@@ -1,0 +1,42 @@
+input {
+    width: 75%;
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 8px;
+    border: 1px solid #c82121;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #00b894;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #391fbd;
+}
+
+.add-task-container {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.add-task-container input,
+.add-task-container select {
+    padding: 6px;
+    font-size: 14px;
+}
+
+.add-task-container button {
+    padding: 6px 12px;
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
